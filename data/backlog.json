@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-24",
- "count": 20,
+ "generated": "2026-12-07",
+ "count": 19,
  "note": "not_automated documented QA cases = the automation backlog (suggested_repo is a hint; confirm from the feature)",
  "cases": [
   {
@@ -71,13 +71,6 @@
    "title": "Macros (imperial units to metric - CP)",
    "section": "Authoring widgets (Nareg) - has failing test inside",
    "url": "https://sofab.atlassian.net/wiki/spaces/SET/pages/1335328787",
-   "suggested_repo": "superdesk-client-core"
-  },
-  {
-   "id": "1344443851",
-   "title": "Publish article that uses new custom fields in CP (Mikayel) - IMPORTANT for AUTOMATION",
-   "section": "Customer-specific",
-   "url": "https://sofab.atlassian.net/wiki/spaces/SET/pages/1344443851",
    "suggested_repo": "superdesk-client-core"
   },
   {
